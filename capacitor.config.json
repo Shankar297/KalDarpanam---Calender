@@ -1,0 +1,6 @@
+{
+  "appId": "com.kaldarpanam.app",
+  "appName": "KalDarpanam",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

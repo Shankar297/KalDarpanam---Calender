@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root, .theme-saffron {
+    --bg-primary: #FFFDF9;
+    --bg-secondary: #FEF3C7;
+    --bg-card: #FFFFFF;
+    --text-primary: #1F2937;
+    --text-muted: #6B7280;
+    --border-color: #FCD34D;
+    --primary-color: #D97706;
+    --primary-hover: #B45309;
+    --sunday-red: #DC2626;
+    --weekday-blue: #1D4ED8;
+    --badge-bg: #FEF3C7;
+    --badge-text: #B45309;
+  }
+
+  /* 🌙 Dark Cosmic Theme */
+  .theme-cosmic {
+    --bg-primary: #020617;
+    --bg-secondary: #0F172A;
+    --bg-card: #1E293B;
+    --text-primary: #F8FAFC;
+    --text-muted: #94A3B8;
+    --border-color: #334155;
+    --primary-color: #38BDF8;
+    --primary-hover: #0284C7;
+    --sunday-red: #EF4444;
+    --weekday-blue: #60A5FA;
+    --badge-bg: #0F172A;
+    --badge-text: #38BDF8;
+  }
+
+  /* 🔴 Royal Maroon Theme */
+  .theme-maroon {
+    --bg-primary: #FAFAF9;
+    --bg-secondary: #F5E6E6;
+    --bg-card: #FFFFFF;
+    --text-primary: #3D0000;
+    --text-muted: #78350F;
+    --border-color: #E5C1C1;
+    --primary-color: #800000;
+    --primary-hover: #5A0909;
+    --sunday-red: #990000;
+    --weekday-blue: #1E3A8A;
+    --badge-bg: #F5E6E6;
+    --badge-text: #800000;
+  }
+
+  /* 📜 Copper Parchment Theme */
+  .theme-parchment {
+    --bg-primary: #FDFBF7;
+    --bg-secondary: #EFE7D6;
+    --bg-card: #FAF6ED;
+    --text-primary: #451A03;
+    --text-muted: #78350F;
+    --border-color: #D97706;
+    --primary-color: #92400E;
+    --primary-hover: #78350F;
+    --sunday-red: #B91C1C;
+    --weekday-blue: #1E40AF;
+    --badge-bg: #EFE7D6;
+    --badge-text: #78350F;
+  }
+}
+
+html, body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+.calendar-cell {
+  background-color: var(--bg-card);
+  border-color: var(--border-color);
+}
+
+.calendar-cell:hover {
+  filter: brightness(0.97);
+}
